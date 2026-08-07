@@ -125,7 +125,8 @@ take over if any of the devices go offline. Redundancy is important to meet orga
 for availability.
 </p>
 
-<h5>Organization Network Diagram Plan Diagram from Compiled Recommendations</h5>
+<h5>Figure 1</h5>
+<p><i>Organization Network Diagram Plan Diagram from Compiled Recommendations</i></p>
 <img width="479" height="579" alt="image" src="https://github.com/user-attachments/assets/82545e3c-5402-4e5a-8229-bf07a0d080a9" />
 
 
