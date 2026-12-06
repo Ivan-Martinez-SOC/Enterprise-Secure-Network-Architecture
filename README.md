@@ -1,5 +1,4 @@
-<h1 align="center"> Secure Network Design Plan </h1>
-<p align="center">Ivan Martinez</p>
+<h1 align="left"> Enterprise Secure Network Architecture </h1>
 
 
 
