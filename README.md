@@ -1,8 +1,26 @@
-<h1 align="left"> Enterprise Secure Network Architecture </h1>
+# Enterprise Secure Network Architecture
+
+## Table of Contents
+[Initial Setup](#initial-setup) <br>
+[Virtual Local Area Network](#virtual-local-area-network) <br>
+[Network Access Control](#network-access-control) <br>
+[Demilitarized Zone](#demilitarized-zone) <br>
+[Firewalls](#firewalls) <br>
+[Intrusion Prevention System](#intrusion-prevention-system) <br>
+[Intrusion Detection System](#intrusion-detection-system) <br>
+[Virtual Private Network](#virtual-private-network) <br>
+[Backups](#backups) <br>
+[Redundancy](#redundancy) <br>
+[References](#references) <br>
+
+## Initial Setup
+
+<h5>Figure 1</h5>
+<p><i>Organization Network Diagram Plan Diagram from Compiled Recommendations</i></p>
+<img width="479" height="579" alt="image" src="https://github.com/user-attachments/assets/82545e3c-5402-4e5a-8229-bf07a0d080a9" />
 
 
-
-<h3>Virtual Local Area Network</h3>
+## Virtual Local Area Network
 <p align="justify">
 Virtual Local Area Network (VLAN) is a technology used to segment the network
 logically. This technology allows the organization to separate its departments and resources into
@@ -14,7 +32,8 @@ happening in the sales department to the accounting department. This helps with 
 where all communications in the sales VLAN only can access resources available for salespeople
 and the accounting VLAN only can only access to resources available for accounting people.
 </p>
-<h3>Network Access Control</h3>
+
+## Network Access Control
 <p align="justify">
 A device the organization should use to ensure authentication into the network from within
 the internal network is to use a network access control (NAC) device. For the organization, there
@@ -25,7 +44,8 @@ have be checked with the NAC device and confirm that the device is allowed to co
 network. If the device is an unknown device, the device will be connected to an isolated network
 where it can have a connection to the internet but not to any of the internal devices.
 </p>
-<h3>Demilitarized zone</h3>
+
+## Demilitarized Zone
 <p align="justify">
 The Demilitarized zone (DMZ) is a network segment that is at the edge of an organization’s
 network and facing the internet. The reason we use the DMZ is because the internet is an untrusted
@@ -35,7 +55,8 @@ untrusted traffic into the internal network. To mitigate this, the organization 
 network with a firewall at the edge facing the internet and a firewall at the edge of the internal
 network. The organization can then put a web server in this DMZ network and all untrusted traffic
 will stay in this segmented DMZ network and not put the internal network at risk.
-  <h3>Firewalls</h3>
+
+## Firewalls
 <p align="justify">
 A firewall is a device that lets you filter traffic coming into the organization network and
 leaving the organization network. This device is your front line defense from the internet that is a
@@ -53,7 +74,8 @@ a firewall is in place for any connectivity to the internet. If all firewalls ar
 to the internet should be shutdown until a firewall is up and running. Continuing operations without
 a firewall will put the internal network at risk to all external networks on the internet.
 </p>
-<h3>Intrusion Prevention System</h3>
+
+## Intrusion Prevention System
 <p align="justify">
 An Intrusion Prevention System (IPS) is a security device that actively monitors the
 network for malicious traffic and stops that traffic. This device will be placed at the edge of the
@@ -62,7 +84,8 @@ and leaving the organization. An IPS is recommended as an additional layer of se
 organization to make sure no malicious activity is happening in the organization’s network
 communications
 </p>
-<h3>Intrusion Detection System</h3>
+
+## Intrusion Detection System
 <p align="justify">
 An Intrusion Detection System (IDS) is a security device that scans network traffic for
 any malicious activity and alerts the organization. An IDS is similar to an IPS where they both
@@ -75,7 +98,7 @@ organization of potential threats.
 </p>
 
 
-<h3>Virtual Private Network</h3>
+## Virtual Private Network
 <p align="justify">
 A Virtual Private Network (VPN) is a technology that allows devices to access the internal
 network from a remote location while keeping the integrity and confidentiality of the data in transit.
@@ -102,7 +125,7 @@ confidential information from being accessed, modified and leaked from external 
 will cause operational risk, financial risk and legal risk for the organization
 </p>
 
-<h3>Backups</h3>
+## Backups
 <p align="justify">
 Backups are important for an organization to recover operations. It is important to have
 two onsite backups and one offsite backup. The offsite backup will need to be outside of the
@@ -111,7 +134,8 @@ backups frequently in a test environment similar to the organizations. Having th
 important for the organization’s recovery and availability for incase a natural disaster happens or
 a malicious attack compromises the internal network.
 </p>
-<h3>Redundancy</h3>
+
+## Redundancy
 <p align="justify">
 Redundancy is a strategy used to make sure availability is always in place for the
 organization so that the organization can avoid having a single point of failure in its network
@@ -124,12 +148,7 @@ take over if any of the devices go offline. Redundancy is important to meet orga
 for availability.
 </p>
 
-<h5>Figure 1</h5>
-<p><i>Organization Network Diagram Plan Diagram from Compiled Recommendations</i></p>
-<img width="479" height="579" alt="image" src="https://github.com/user-attachments/assets/82545e3c-5402-4e5a-8229-bf07a0d080a9" />
-
-
-<h3>References</h3>
+## References
 <p>Stewart, J. M., & Kinsey, D. (2021). Network security, firewalls, and VPNS.</p>
 
 
