@@ -11,7 +11,7 @@
 [Virtual Private Network](#virtual-private-network) <br>
 [Backups](#backups) <br>
 [Redundancy](#redundancy) <br>
-[References](#references) <br>
+[Resources](#resources) <br>
 
 ## Initial Setup
 
@@ -148,7 +148,7 @@ take over if any of the devices go offline. Redundancy is important to meet orga
 for availability.
 </p>
 
-## References
+## Resources
 <p>Stewart, J. M., & Kinsey, D. (2021). Network security, firewalls, and VPNS.</p>
 
 
