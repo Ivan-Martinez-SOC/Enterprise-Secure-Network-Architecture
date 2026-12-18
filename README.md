@@ -20,7 +20,7 @@ In this project, I will briefly be showcasing my secure network architecture pla
 A Secure Network design plan is important for the foundation of any network being built. Building something without laying out all the needs and requirements will lead to financial loss, legal issues, and slowdown in business operations. To prevent this, it is important to understand the organizations operations and what needs to stay protected.
 
 <img width="479" height="579" alt="image" src="https://github.com/user-attachments/assets/82545e3c-5402-4e5a-8229-bf07a0d080a9" />
-<p><i>Enterprise Network Diagram Plan Diagram</i></p>
+<p><i>Enterprise Secure Network Architecture Plan Diagram</i></p>
 
 ## Virtual Local Area Network
 <p align="justify">
