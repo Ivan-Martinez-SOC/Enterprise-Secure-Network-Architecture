@@ -35,6 +35,8 @@ where all communications in the sales VLAN only can access resources available f
 and the accounting VLAN only can only access to resources available for accounting people.
 </p>
 
+<img width="446" height="212" alt="image" src="https://github.com/user-attachments/assets/79422832-153d-4463-844d-fe406a65f513" />
+
 
 
 
@@ -73,14 +75,13 @@ to the internet should be shutdown until a firewall is up and running. Continuin
 a firewall will put the internal network at risk to all external networks on the internet.
 </p>
 
-<img width="540" height="246" alt="image" src="https://github.com/user-attachments/assets/67571033-b36c-4dde-be52-fafe5afade95" />
 
 <p align="justify">
 The Demilitarized Zone (DMZ) is a network segment that is at the edge of an organization’s
 network and facing the internet. The DMZ would be in between your public facing firewall and your internal firewall. The reason we use the DMZ is to create a buffer between the internet and the organizations internal network. This zone allows the organization to have two layers of defense between the internet and the internal network and allows the organization to have public devices accessible in this segment of the network. For example, if the organization has a public web server that needs to send and receive traffic from
 and to the internet, placing it in the internal network puts the organization at risk. To mitigate this, the organization should put their public web server in the DMZ that way it allows the public to access the organizations website but not allowing that traffic into the internal network.
-
-
+</p>
+<img width="540" height="246" alt="image" src="https://github.com/user-attachments/assets/67571033-b36c-4dde-be52-fafe5afade95" />
 
 ## IPS and IDS
 
