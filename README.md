@@ -61,6 +61,8 @@ By doing this configuration, it allows the organization to manage what traffic c
 of the network easier. 
 </p>
 
+
+
 <p align="justify">Now the placement of the firewalls is important to consider for the organizations. 
 One of the firewalls is placed on the edge facing the internet and one will be placed at the
 end of the Demilitarized Zone (DMZ) where the edge of the internal network is. If one layer of firewall gets compromised, we
@@ -70,6 +72,8 @@ a firewall is in place for any connectivity to the internet. If all firewalls ar
 to the internet should be shutdown until a firewall is up and running. Continuing operations without
 a firewall will put the internal network at risk to all external networks on the internet.
 </p>
+
+<img width="540" height="246" alt="image" src="https://github.com/user-attachments/assets/67571033-b36c-4dde-be52-fafe5afade95" />
 
 <p align="justify">
 The Demilitarized Zone (DMZ) is a network segment that is at the edge of an organization’s
