@@ -18,7 +18,7 @@ A Secure Network design plan is important for the foundation of any network bein
 
 In the following diagram, I demonstrate all the logical controls needed for the foundation of a secure network architecture. In this document, I will explain why they are important. Every organization has different financial spending, different assets to protect and different methods of operations. Therefore not all logical controls will be applicable such as VPNs. However, I highly recommended to have a sort of implementation that fits more in the needs of your organization.
 
-<img width="450" height="550" alt="image" src="https://github.com/user-attachments/assets/82545e3c-5402-4e5a-8229-bf07a0d080a9" />
+<img width="600" height="700" alt="image" src="https://github.com/user-attachments/assets/82545e3c-5402-4e5a-8229-bf07a0d080a9" />
 <p><i>Enterprise Secure Network Architecture Plan Diagram</i></p>
 
 ## VLANs
