@@ -4,15 +4,12 @@ In this project, I will briefly be showcasing my secure network architecture pla
 
 ## Table of Contents
 [Initial Overview](#initial-overview) <br>
-[Virtual Local Area Network](#virtual-local-area-network) <br>
-[Network Access Control](#network-access-control) <br>
-[Demilitarized Zone](#demilitarized-zone) <br>
+[VLAN](#vlan) <br>
+[NAC](#nac) <br>
 [Firewalls](#firewalls) <br>
-[Intrusion Prevention System](#intrusion-prevention-system) <br>
-[Intrusion Detection System](#intrusion-detection-system) <br>
-[Virtual Private Network](#virtual-private-network) <br>
-[Backups](#backups) <br>
-[Redundancy](#redundancy) <br>
+[IDS and IPS](#ids-and-ips) <br>
+[VPN](#vpn) <br>
+[Backups and Redundancy](#backups-and-redundancy) <br>
 [Resources](#resources) <br>
 
 ## Initial Overview
@@ -22,7 +19,7 @@ A Secure Network design plan is important for the foundation of any network bein
 <img width="479" height="579" alt="image" src="https://github.com/user-attachments/assets/82545e3c-5402-4e5a-8229-bf07a0d080a9" />
 <p><i>Enterprise Secure Network Architecture Plan Diagram</i></p>
 
-## Virtual Local Area Network
+## VLAN
 <p align="justify">
 Virtual Local Area Network (VLAN) is a technology used to segment the network
 logically. This technology allows the organization to separate its departments and resources into
@@ -35,7 +32,7 @@ where all communications in the sales VLAN only can access resources available f
 and the accounting VLAN only can only access to resources available for accounting people.
 </p>
 
-## Network Access Control
+## NAC
 <p align="justify">
 A device the organization should use to ensure authentication into the network from within
 the internal network is to use a network access control (NAC) device. For the organization, there
@@ -47,7 +44,7 @@ network. If the device is an unknown device, the device will be connected to an 
 where it can have a connection to the internet but not to any of the internal devices.
 </p>
 
-## Demilitarized Zone
+## Firewalls
 <p align="justify">
 The Demilitarized zone (DMZ) is a network segment that is at the edge of an organization’s
 network and facing the internet. The reason we use the DMZ is because the internet is an untrusted
@@ -58,7 +55,6 @@ network with a firewall at the edge facing the internet and a firewall at the ed
 network. The organization can then put a web server in this DMZ network and all untrusted traffic
 will stay in this segmented DMZ network and not put the internal network at risk.
 
-## Firewalls
 <p align="justify">
 A firewall is a device that lets you filter traffic coming into the organization network and
 leaving the organization network. This device is your front line defense from the internet that is a
@@ -77,7 +73,8 @@ to the internet should be shutdown until a firewall is up and running. Continuin
 a firewall will put the internal network at risk to all external networks on the internet.
 </p>
 
-## Intrusion Prevention System
+## IDS and IPS
+
 <p align="justify">
 An Intrusion Prevention System (IPS) is a security device that actively monitors the
 network for malicious traffic and stops that traffic. This device will be placed at the edge of the
@@ -87,7 +84,6 @@ organization to make sure no malicious activity is happening in the organization
 communications
 </p>
 
-## Intrusion Detection System
 <p align="justify">
 An Intrusion Detection System (IDS) is a security device that scans network traffic for
 any malicious activity and alerts the organization. An IDS is similar to an IPS where they both
@@ -100,7 +96,7 @@ organization of potential threats.
 </p>
 
 
-## Virtual Private Network
+## VPN
 <p align="justify">
 A Virtual Private Network (VPN) is a technology that allows devices to access the internal
 network from a remote location while keeping the integrity and confidentiality of the data in transit.
@@ -127,7 +123,7 @@ confidential information from being accessed, modified and leaked from external 
 will cause operational risk, financial risk and legal risk for the organization
 </p>
 
-## Backups
+## Backups and Redundancy
 <p align="justify">
 Backups are important for an organization to recover operations. It is important to have
 two onsite backups and one offsite backup. The offsite backup will need to be outside of the
@@ -137,7 +133,6 @@ important for the organization’s recovery and availability for incase a natura
 a malicious attack compromises the internal network.
 </p>
 
-## Redundancy
 <p align="justify">
 Redundancy is a strategy used to make sure availability is always in place for the
 organization so that the organization can avoid having a single point of failure in its network
