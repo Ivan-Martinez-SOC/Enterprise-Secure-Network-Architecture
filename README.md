@@ -1,13 +1,13 @@
 # Enterprise Secure Network Architecture
 
-In this project, I will briefly be showcasing my secure network architecture plan for an enterprise to build its network foundation from. I will then continue with key logical controls I recommended any secure network plan to have in place.
+In this project, I will briefly showcase my secure network architecture plan for an enterprise to build its network foundation from and highlight key logical controls I recommend any secure network plan to have in place.
 
 ## Table of Contents
 [Initial Overview](#initial-overview) <br>
-[VLAN](#vlan) <br>
+[VLANs](#vlans) <br>
 [NAC](#nac) <br>
 [Firewalls](#firewalls) <br>
-[IDS and IPS](#ids-and-ips) <br>
+[IPS and IDS](#ips-and-ids) <br>
 [VPN](#vpn) <br>
 [Backups and Redundancy](#backups-and-redundancy) <br>
 [Resources](#resources) <br>
@@ -16,21 +16,27 @@ In this project, I will briefly be showcasing my secure network architecture pla
 
 A Secure Network design plan is important for the foundation of any network being built. Building something without laying out all the needs and requirements will lead to financial loss, legal issues, and slowdown in business operations. To prevent this, it is important to understand the organizations operations and what needs to stay protected.
 
-<img width="479" height="579" alt="image" src="https://github.com/user-attachments/assets/82545e3c-5402-4e5a-8229-bf07a0d080a9" />
+In the following diagram, I demonstrate all the logical controls needed for the foundation of a secure network architecture. In this document, I will explain why they are important. Every organization has different financial spending, different assets to protect and different methods of operations. Therefore not all logical controls will be applicable such as VPNs however I highly recommended to have a sort of implementation that fits more in the needs of your organization.
+
+<img width="450" height="550" alt="image" src="https://github.com/user-attachments/assets/82545e3c-5402-4e5a-8229-bf07a0d080a9" />
 <p><i>Enterprise Secure Network Architecture Plan Diagram</i></p>
 
-## VLAN
+## VLANs
 <p align="justify">
 Virtual Local Area Network (VLAN) is a technology used to segment the network
-logically. This technology allows the organization to separate its departments and resources into
+logically. This technology is configured on all the network switches of the organization and it allows the 
+organization to separate its departments and resources into
 separate segmented networks where they cannot access other segmented networks unless they are
 configured to. Using this technology, the organization can separate the departments into separate
-VLANs. VLAN 2 is for the accounting department and VLAN 3 is for the sales department.
+VLANs. For example, VLAN 2 is for the accounting department and VLAN 3 is for the sales department.
 Having these departments be separated into different VLANs prevents communication from
 happening in the sales department to the accounting department. This helps with Confidentiality
 where all communications in the sales VLAN only can access resources available for salespeople
 and the accounting VLAN only can only access to resources available for accounting people.
 </p>
+
+
+
 
 ## NAC
 <p align="justify">
@@ -38,42 +44,42 @@ A device the organization should use to ensure authentication into the network f
 the internal network is to use a network access control (NAC) device. For the organization, there
 should be a documented list of all devices that are going to be connected to the internal network
 and the list will have all the MAC addresses for the devices. The organization will put this MAC
-address list onto the NAC device and whenever a device connects to the internal network, it will
+address list onto the NAC device and when a device connects to the internal network, it will
 have be checked with the NAC device and confirm that the device is allowed to connect to the
 network. If the device is an unknown device, the device will be connected to an isolated network
 where it can have a connection to the internet but not to any of the internal devices.
 </p>
 
 ## Firewalls
-<p align="justify">
-The Demilitarized zone (DMZ) is a network segment that is at the edge of an organization’s
-network and facing the internet. The reason we use the DMZ is because the internet is an untrusted
-network and the organization has a public web server that needs to send and receive traffic from
-and to the internet. This web server puts the internal network at risk if we allow the firewall
-untrusted traffic into the internal network. To mitigate this, the organization will establish the DMZ
-network with a firewall at the edge facing the internet and a firewall at the edge of the internal
-network. The organization can then put a web server in this DMZ network and all untrusted traffic
-will stay in this segmented DMZ network and not put the internal network at risk.
 
 <p align="justify">
 A firewall is a device that lets you filter traffic coming into the organization network and
 leaving the organization network. This device is your front line defense from the internet that is a
-untrusted network where malicious attackers can easily attack the internal network. The
+untrusted network where malicious adversaries can easily enter and attack the internal network. The
 organization should set up the firewalls to filter out all traffic by default and deny it by exception.
 By doing this configuration, it allows the organization to manage what traffic can come in and out
 of the network easier. 
 </p>
+
 <p align="justify">Now the placement of the firewalls is important to consider for the organizations. 
 One of the firewalls is placed on the edge facing the internet and one will be placed at the
-end of the DMZ where the edge of the internal network is. If one firewall gets compromised, we
-still have the other firewall in place for organizations’ functions. This placement is most effective
+end of the Demilitarized Zone (DMZ) where the edge of the internal network is. If one layer of firewall gets compromised, we
+still have the other layer of firewalls in place for organizations’ functions. This placement is most effective
 to reduce the attack surface for the organizations network from outside threats. It is important that
 a firewall is in place for any connectivity to the internet. If all firewalls are down, all connectivity
 to the internet should be shutdown until a firewall is up and running. Continuing operations without
 a firewall will put the internal network at risk to all external networks on the internet.
 </p>
 
-## IDS and IPS
+<p align="justify">
+The Demilitarized Zone (DMZ) is a network segment that is at the edge of an organization’s
+network and facing the internet. The DMZ would be in between your public facing firewall and your internal firewall. The reason we use the DMZ is to create a buffer between the internet and the organizations internal network. This zone allows the organization to have two layers of defense between the internet and the internal network and allows the organization to have public devices accessible in this segment of the network. For example, if the organization has a public web server that needs to send and receive traffic from
+and to the internet, placing it in the internal network puts the organization at risk. To mitigate this, the organization should put their public web server in the DMZ that way it allows the public to access the organizations website but not allowing that traffic into the internal network.
+
+
+
+## IPS and IDS
+
 
 <p align="justify">
 An Intrusion Prevention System (IPS) is a security device that actively monitors the
@@ -92,9 +98,7 @@ monitoring the network traffic and is instead more involved into looking at the 
 traffic that the network is and notifying the organization. For this plan, I recommend the
 organization to have both devices in place where the IPS is actively in place to stop any attacks
 from potentially happening an IDS allows a more in depth analysis of the traffic and notifies the
-organization of potential threats.
-</p>
-
+organization of potential threats.</p>
 
 ## VPN
 <p align="justify">
